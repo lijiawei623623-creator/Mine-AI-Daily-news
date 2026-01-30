@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mine-AI-Daily</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #f0f2f5; color: #1a1a2e; line-height: 1.6; }
+  .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 20px; text-align: center; color: #fff; }
+  .header h1 { font-size: 2.2em; font-weight: 800; letter-spacing: 2px; }
+  .header .date { font-size: 1em; margin-top: 8px; opacity: 0.85; }
+  .header .subtitle { font-size: 0.95em; margin-top: 4px; opacity: 0.7; }
+  .container { max-width: 800px; margin: -30px auto 40px; padding: 0 16px; position: relative; z-index: 1; }
+  .card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; text-decoration: none; display: block; color: inherit; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
+  .card .rank { display: inline-block; background: linear-gradient(135deg, #667eea, #764ba2); color: #fff; width: 28px; height: 28px; border-radius: 50%; text-align: center; line-height: 28px; font-size: 0.85em; font-weight: 700; margin-right: 10px; flex-shrink: 0; }
+  .card .rank.top3 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+  .card .title-row { display: flex; align-items: center; margin-bottom: 10px; }
+  .card .title { font-size: 1.1em; font-weight: 700; flex: 1; }
+  .card .summary { font-size: 0.92em; color: #555; margin-bottom: 12px; }
+  .card .meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .card .tag { display: inline-block; background: #f0f0ff; color: #667eea; padding: 2px 10px; border-radius: 20px; font-size: 0.78em; font-weight: 500; }
+  .card .source { font-size: 0.78em; color: #999; margin-left: auto; }
+  .footer { text-align: center; padding: 20px; color: #aaa; font-size: 0.82em; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Mine-AI-Daily</h1>
+  <div class="date">2026年01月30日 星期五</div>
+  <div class="subtitle">AI industry insights, curated daily</div>
+</div>
+<div class="container">
+  <a class="card" href="https://techstartups.com/2026/01/29/top-tech-news-today-january-29-2026/" target="_blank">
+  <div class="title-row">
+    <span class="rank top3">1</span>
+    <span class="title">Nvidia、微软、亚马逊拟向OpenAI注资600亿美元</span>
+  </div>
+  <div class="summary">据报道，Nvidia、微软和亚马逊正在就一项总额高达600亿美元的投资方案与OpenAI进行谈判，凸显前沿AI已进入资本密集型时代，科技巨头争相押注AI基础设施。</div>
+  <div class="meta">
+    <span class="tag">融资</span>
+    <span class="tag">大模型</span>
+    <span class="tag">OpenAI</span>
+    <span class="source">Tech Startups</span>
+  </div>
+</a>
+
+<a class="card" href="https://techstartups.com/2026/01/29/top-tech-news-today-january-29-2026/" target="_blank">
+  <div class="title-row">
+    <span class="rank top3">2</span>
+    <span class="title">Google将Gemini深度集成至Chrome，浏览器变身AI智能体</span>
+  </div>
+  <div class="summary">Google正在Chrome中推出Gemini驱动的"自动浏览"功能，可执行多步骤任务如信息调研、表单填写和跨服务协调，将浏览器从被动工具变为主动AI代理层。</div>
+  <div class="meta">
+    <span class="tag">AI应用</span>
+    <span class="tag">智能体</span>
+    <span class="tag">Google</span>
+    <span class="source">Tech Startups</span>
+  </div>
+</a>
+
+<a class="card" href="https://www.cnbc.com/2026/01/29/apple-acquires-israeli-startup-qai-.html" target="_blank">
+  <div class="title-row">
+    <span class="rank top3">3</span>
+    <span class="title">苹果收购以色列AI初创公司Q.ai</span>
+  </div>
+  <div class="summary">苹果收购了以色列秘密AI初创公司Q.ai，该公司疑似从事音频AI相关研发。其CEO此前曾将PrimeSense出售给苹果，投资方包括GV和Kleiner Perkins。</div>
+  <div class="meta">
+    <span class="tag">收购</span>
+    <span class="tag">苹果</span>
+    <span class="tag">AI应用</span>
+    <span class="source">CNBC</span>
+  </div>
+</a>
+
+<a class="card" href="https://techcrunch.com/2026/01/12/anthropic-announces-claude-for-healthcare-following-openais-chatgpt-health-reveal/" target="_blank">
+  <div class="title-row">
+    <span class="rank">4</span>
+    <span class="title">Anthropic与OpenAI双双进军医疗AI领域</span>
+  </div>
+  <div class="summary">继OpenAI推出ChatGPT Health后，Anthropic发布Claude for Healthcare工具套件，可总结病历、解读检查结果、识别健康指标模式，AI医疗应用竞争加速。</div>
+  <div class="meta">
+    <span class="tag">AI医疗</span>
+    <span class="tag">Anthropic</span>
+    <span class="tag">OpenAI</span>
+    <span class="source">TechCrunch</span>
+  </div>
+</a>
+
+<a class="card" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-New-Physical-AI-Models-as-Global-Partners-Unveil-Next-Generation-Robots/default.aspx" target="_blank">
+  <div class="title-row">
+    <span class="rank">5</span>
+    <span class="title">NVIDIA发布物理AI模型，宣告"机器人的ChatGPT时刻"到来</span>
+  </div>
+  <div class="summary">黄仁勋在CES 2026上发布全新物理AI开放模型和框架，Rubin架构将于下半年取代Blackwell，全球合作伙伴展示下一代机器人，物理AI成为行业新热点。</div>
+  <div class="meta">
+    <span class="tag">具身智能</span>
+    <span class="tag">芯片</span>
+    <span class="tag">NVIDIA</span>
+    <span class="source">NVIDIA Investor</span>
+  </div>
+</a>
+
+<a class="card" href="https://www.cnbc.com/2026/01/03/anthropic-daniela-amodei-do-more-with-less-bet.html" target="_blank">
+  <div class="title-row">
+    <span class="rank">6</span>
+    <span class="title">Anthropic坚持"少花钱多办事"策略，或将筹备IPO</span>
+  </div>
+  <div class="summary">Anthropic联合创始人Daniela Amodei表示，未来竞争不靠最大规模的预训练，而靠每美元算力的产出效率。据报道Anthropic已聘请律所筹备IPO，估值达1830亿美元。</div>
+  <div class="meta">
+    <span class="tag">Anthropic</span>
+    <span class="tag">IPO</span>
+    <span class="tag">融资</span>
+    <span class="source">CNBC</span>
+  </div>
+</a>
+
+<a class="card" href="https://techcrunch.com/2026/01/26/ai-startup-cvector-raises-5m-for-its-industrial-nervous-system/" target="_blank">
+  <div class="title-row">
+    <span class="rank">7</span>
+    <span class="title">工业AI初创CVector融资500万美元打造"工业神经系统"</span>
+  </div>
+  <div class="summary">AI初创公司CVector完成500万美元融资，致力于构建工业领域的"神经系统"，将AI深度嵌入制造和工业流程，推动AI从消费级向工业级落地。</div>
+  <div class="meta">
+    <span class="tag">融资</span>
+    <span class="tag">工业AI</span>
+    <span class="tag">初创公司</span>
+    <span class="source">TechCrunch</span>
+  </div>
+</a>
+
+<a class="card" href="https://llm-stats.com/llm-updates" target="_blank">
+  <div class="title-row">
+    <span class="rank">8</span>
+    <span class="title">Llama 4开源发布：千万级上下文窗口刷新纪录</span>
+  </div>
+  <div class="summary">Meta发布Llama 4系列，其中Scout支持1000万token上下文窗口，Maverick拥有4000亿参数。开源大模型在推理和代码能力上逼近商用模型水平。</div>
+  <div class="meta">
+    <span class="tag">开源</span>
+    <span class="tag">大模型</span>
+    <span class="tag">Meta</span>
+    <span class="source">LLM Stats</span>
+  </div>
+</a>
+
+<a class="card" href="https://www.axios.com/2026/01/01/ai-2026-money-openai-google-anthropic-agents" target="_blank">
+  <div class="title-row">
+    <span class="rank">9</span>
+    <span class="title">MCP协议成为AI智能体通信标准，已捐赠Linux基金会</span>
+  </div>
+  <div class="summary">Anthropic的模型上下文协议(MCP)被称为"AI的USB-C"，OpenAI、微软、Google均已采用。Anthropic近日将MCP捐赠给Linux基金会旗下的Agentic AI基金会，推动行业标准化。</div>
+  <div class="meta">
+    <span class="tag">智能体</span>
+    <span class="tag">开源</span>
+    <span class="tag">标准化</span>
+    <span class="source">Axios</span>
+  </div>
+</a>
+
+<a class="card" href="https://gizmodo.com/will-2026-be-the-year-that-the-ai-industry-stops-crowing-about-agi-2000707012" target="_blank">
+  <div class="title-row">
+    <span class="rank">10</span>
+    <span class="title">AI行业开始远离AGI炒作，转向务实路线</span>
+  </div>
+  <div class="summary">Anthropic CEO Dario Amodei表示"一直不喜欢AGI这个词"，行业正从暴力扩展转向新架构研究，从炫酷Demo转向实际部署，2026年被定义为AI"务实之年"。</div>
+  <div class="meta">
+    <span class="tag">行业趋势</span>
+    <span class="tag">AGI</span>
+    <span class="tag">大模型</span>
+    <span class="source">Gizmodo</span>
+  </div>
+</a>
+
+<a class="card" href="https://www.kslaw.com/news-and-insights/new-state-ai-laws-are-effective-on-january-1-2026-but-a-new-executive-order-signals-disruption" target="_blank">
+  <div class="title-row">
+    <span class="rank">11</span>
+    <span class="title">美国AI监管博弈：州法与联邦行政令冲突加剧</span>
+  </div>
+  <div class="summary">加州AI透明法案和德州AI治理法案已于1月1日生效，但特朗普签署行政令拟以联邦政策框架取代各州AI法律，AI监管权争夺战正式打响。</div>
+  <div class="meta">
+    <span class="tag">监管</span>
+    <span class="tag">政策</span>
+    <span class="tag">美国</span>
+    <span class="source">King & Spalding</span>
+  </div>
+</a>
+
+<a class="card" href="https://news.crunchbase.com/venture/crunchbase-predicts-vcs-expect-more-funding-ai-ipo-ma-2026-forecast/" target="_blank">
+  <div class="title-row">
+    <span class="rank">12</span>
+    <span class="title">2026年AI投资持续火热：VC部署预计增长10%</span>
+  </div>
+  <div class="summary">2025年AI领域吸引2023亿美元投资，占全球融资近50%。xAI以200亿美元开启2026年融资季，AI初创估值溢价达42%，旧金山湾区独占四分之三美国AI融资。</div>
+  <div class="meta">
+    <span class="tag">融资</span>
+    <span class="tag">风投</span>
+    <span class="tag">市场</span>
+    <span class="source">Crunchbase</span>
+  </div>
+</a>
+</div>
+<div class="footer">Powered by Mine-AI-Daily | Data sourced from leading tech media</div>
+</body>
+</html>
